@@ -15,9 +15,11 @@ public class Patient {
 	            	                      this.doctor = doctor;
 	             }
 	             
-	             public void displayAssignedDoctor() {
-	            	 if(doctor != null) {
-	            		 doctor.displayDoctorDetails();
+	             public void displayAssignedDoctor() 
+	             {
+	            	 if(doctor != null) 
+	            	 {
+	            		 doctor.displayBasicDoctorDetails();
 	            	 } else {
 	            		 System.out.println("No doctors assigned yet..");
 	            	 }
